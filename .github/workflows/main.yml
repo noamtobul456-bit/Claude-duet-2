@@ -43,12 +43,13 @@ jobs:
           java-version: '17'
 
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
+        with:
+          packages: platform-tools
 
       - name: Install Android SDK Packages
         run: |
-          sdkmanager "platform-tools" \
-            "platforms;android-35" \
+          sdkmanager "platforms;android-35" \
             "build-tools;35.0.0"
 
       - name: Install Dependencies
@@ -76,5 +77,5 @@ jobs:
         if: success()
         run: |
           echo "## APK Build Successful!" >> $GITHUB_STEP_SUMMARY
-          echo "Your Claude Duet APK is ready." >> $GITHUB_STEP_SUMMARY
-          echo "Download it from the workflow Artifacts section." >> $GITHUB_STEP_SUMMARY
+          echo "Claude Duet APK is ready!" >> $GITHUB_STEP_SUMMARY
+          echo "Download from the Artifacts section." >> $GITHUB_STEP_SUMMARY
