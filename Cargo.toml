@@ -1,0 +1,12 @@
+[package]
+name = "duet-desktop"
+version = "0.1.0"
+description = "Duet desktop shell"
+authors = ["Duet"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }

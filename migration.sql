@@ -1,0 +1,2 @@
+-- Initial schema is generated from schema.prisma with `pnpm db:migrate`.
+-- Run `pnpm db:migrate` to create provider-specific SQL and migration metadata.
